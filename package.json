@@ -1,0 +1,36 @@
+{
+  "name": "@rishi-kumar-verma/tiptap-quick-links-menu",
+  "version": "1.0.1",
+  "description": "A Tiptap extension + React UI for inserting UTM-tracked links via chip-style buttons.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src --ext .ts,.tsx",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "tiptap",
+    "extension",
+    "utm",
+    "quick links",
+    "react",
+    "editor"
+  ],
+  "author": "Rishi Kumar Verma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rishi-kumar-verma/tiptap-quick-links-menu.git"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.10.1",
+    "@tiptap/react": "^3.10.1",
+    "csstype": "^3.1.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
