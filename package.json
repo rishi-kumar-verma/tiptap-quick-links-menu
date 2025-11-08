@@ -1,5 +1,5 @@
 {
-  "name": "@rishi-kumar-verma/tiptap-quick-links-menu",
+  "name": "tiptap-quick-links-menu",
   "version": "1.0.2",
   "description": "A Tiptap extension + React UI for inserting UTM-tracked links via chip-style buttons.",
   "main": "dist/index.js",

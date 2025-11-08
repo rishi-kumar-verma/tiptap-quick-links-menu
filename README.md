@@ -9,7 +9,7 @@ A Tiptap extension + React UI that lets users insert UTM-tracked links via chip-
 ## 🔧 Installation
 
 ```bash
-npm install @rishi-kumar-verma/tiptap-quick-links-menu
+npm install tiptap-quick-links-menu
 Here’s an updated and polished `README.md` for your `QuickLinksMenu` Tiptap extension, including a demo usage section and author credits:
 
 ---
