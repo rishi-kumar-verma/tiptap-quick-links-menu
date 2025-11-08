@@ -100,7 +100,3 @@ Made with ❤️ by [Rishi Kumar Verma](https://github.com/rishi-kumar-verma)
 
 MIT
 ```
-
----
-
-Let me know if you’d like to add a live demo link, screenshots, or badges for build status and coverage!
