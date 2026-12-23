@@ -10,7 +10,7 @@ export const QuickLinksMenuUI = ({ editor, links, }) => {
             flexWrap: "wrap",
             gap: "8px",
             marginBottom: "12px",
-        } }, links.map(({ label, url }) => (React.createElement("button", { key: url, onClick: () => insertLink(label, url), style: {
+        } }, links.map(({ label, url }) => (React.createElement("button", { key: url, type: "button", onClick: () => insertLink(label, url), style: {
             padding: "6px 12px",
             borderRadius: "16px",
             backgroundColor: "#f0f0f0",

@@ -26,6 +26,7 @@ export const QuickLinksMenuUI = ({
       {links.map(({ label, url }) => (
         <button
           key={url}
+          type="button"
           onClick={() => insertLink(label, url)}
           style={{
             padding: "6px 12px",
